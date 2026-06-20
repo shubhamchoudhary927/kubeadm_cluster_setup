@@ -111,7 +111,7 @@ kubectl get pods -A     # All pods should be Running
 
 Step 8 — (Optional) Add a Real Second Worker Node
 If you have a second VPS/machine, run Steps 1–3 on it, then paste the join command saved from Step 4:
-bashsudo kubeadm join <worker node ip>:6443 \
+sudo kubeadm join <worker node ip>:6443 \
   --token <token> \
   --discovery-token-ca-cert-hash sha256:<hash>
 
